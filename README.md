@@ -8,7 +8,7 @@ The website for PDA Goldens, a Golden Retriever breeder in North Ogden, Utah.
 
 ## Changing the site
 
-Nearly everything that changes is in [`content.js`](content.js): litters and prices, the deposit, the words about each dog, the phone and email, and the Facebook and Instagram links. Photos go in [`photos`](photos). Save a change on the main branch and the site updates itself in a minute or two.
+Nearly everything that changes is in [`content.js`](content.js): litters and prices, the deposit, the words about each dog, the phone and email, and the Facebook and Instagram links. Photos go in [`photos`](photos). Save a change and the site updates itself in a minute or two.
 
 The site asks search engines not to list it for now. To change that, set `listed` to `true` in `content.js`.
 

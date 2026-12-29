@@ -1,10 +1,10 @@
-# Checks the site, builds it and publishes it to GitHub Pages after every change to main.
+# Checks and builds the site after every change, and publishes it to GitHub Pages
+# when the change is on the repository's default branch.
 # One-time setup: Settings, Pages, Build and deployment, Source: GitHub Actions.
 name: Publish the site
 
 on:
   push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -35,6 +35,7 @@ jobs:
 
   deploy:
     needs: build
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     environment:
       name: github-pages
