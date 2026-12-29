@@ -1,0 +1,118 @@
+home page bytes (before compression) 106503
+p360-puppies {"over":0,"h":3745,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":36} []
+p360-nothing-here {"over":0,"h":876,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":34} ["404 http://127.0.0.1:8123/pda-goldens/nothing-here","Failed to load resource: the server responded with a status of 404 (Not Found)"]
+p360-apply {"over":0,"h":2290,"wide":[]} {"bad":[["target-size",["#email Target has insufficient size because it is partially obscured (smallest space is 320px by 21.8px, should be at least 24px by 24px)"]]],"unsure":[["color-contrast",["h1",".lead"]]],"ok":42} []
+p360-dogs {"over":0,"h":3903,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".title > .lead"]]],"ok":37} []
+p360-home {"over":0,"h":4353,"wide":[]} {"bad":[],"unsure":[["color-contrast",[".slogan","h1"]]],"ok":36} []
+phone-apply {"over":0,"h":2175,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":42} []
+phone-nothing-here {"over":0,"h":880,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":34} ["404 http://127.0.0.1:8123/pda-goldens/nothing-here","Failed to load resource: the server responded with a status of 404 (Not Found)"]
+p320-dogs {"over":0,"h":4304,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".title > .lead"]]],"ok":37} []
+phone-dogs {"over":0,"h":3735,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".title > .lead"]]],"ok":37} []
+phone-puppies {"over":0,"h":3603,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":36} []
+p320-home {"over":0,"h":4531,"wide":[]} {"bad":[],"unsure":[["color-contrast",[".slogan","h1"]]],"ok":36} []
+phone-home {"over":0,"h":4201,"wide":[]} {"bad":[],"unsure":[["color-contrast",[".slogan","h1"]]],"ok":36} []
+p320-nothing-here {"over":0,"h":903,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":34} ["404 http://127.0.0.1:8123/pda-goldens/nothing-here","Failed to load resource: the server responded with a status of 404 (Not Found)"]
+big-apply {"over":0,"h":1793,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":42} []
+big-dogs {"over":0,"h":2522,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".title > .lead"]]],"ok":37} []
+big-puppies {"over":0,"h":2644,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":36} []
+big-home {"over":0,"h":3614,"wide":[]} {"bad":[],"unsure":[["color-contrast",[".slogan","h1"]]],"ok":36} []
+laptop-dogs {"over":0,"h":2493,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".title > .lead"]]],"ok":37} []
+p320-puppies {"over":0,"h":4023,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":36} []
+laptop-puppies {"over":0,"h":2629,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":36} []
+laptop-nothing-here {"over":0,"h":800,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":34} ["404 http://127.0.0.1:8123/pda-goldens/nothing-here","Failed to load resource: the server responded with a status of 404 (Not Found)"]
+laptop-apply {"over":0,"h":1787,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":42} []
+p320-apply {"over":0,"h":2385,"wide":[]} {"bad":[["target-size",["#last Target has insufficient size because it is partially obscured (smallest space is 280px by 17.5px, should be at least 24px by 24px)"]]],"unsure":[["color-contrast",["h1",".lead"]]],"ok":42} []
+laptop-home {"over":0,"h":3515,"wide":[]} {"bad":[],"unsure":[["color-contrast",[".slogan","h1"]]],"ok":36} []
+big-nothing-here {"over":0,"h":1080,"wide":[]} {"bad":[],"unsure":[["color-contrast",["h1",".lead"]]],"ok":34} ["404 http://127.0.0.1:8123/pda-goldens/nothing-here","Failed to load resource: the server responded with a status of 404 (Not Found)"]
+photos laptop gallery.html {"over":0,"h":1555,"wide":[]} []
+photos laptop puppies.html {"over":0,"h":2877,"wide":[]} []
+photos laptop dogs.html {"over":0,"h":3085,"wide":[]} []
+bigtext dogs.html {"over":0,"h":8087,"wide":[]}
+photos phone gallery.html {"over":0,"h":2715,"wide":[]} []
+bigtext puppies.html {"over":0,"h":6901,"wide":[]}
+bigtext  {"over":0,"h":7792,"wide":[]}
+photos phone puppies.html {"over":0,"h":4005,"wide":[]} []
+photos laptop  {"over":0,"h":4028,"wide":[]} []
+photos phone dogs.html {"over":0,"h":4600,"wide":[]} []
+photos phone  {"over":0,"h":4905,"wide":[]} []
+empty form sends {"shown":false,"at":"first"}
+bigtext apply.html {"over":0,"h":4152,"wide":[]}
+tab ["Skip to the page","PDA Goldens","Home","Our dogs","Puppies","Apply","Start a puppy applicatio","Call 801-458-0261","Call 801-458-0261","Email us","RubyAKC 2015","KonaAKC 2018Father: Have","KerleyAKC 2022Father: Ch","MollyAKC 2021Father: Cha","Meet all four","How buying a puppy works"]
+after http://127.0.0.1:8123/pda-goldens/apply.html nav mailto:pdagoldens@gmail.com?subject=Puppy%20application%20from%20Test%20O%27Person&body=Name%3A%20Test%20O%27Person%0D%0AEmail%3A%20test%40example.com%0D%0APhone%3A%20555-0100%0D%0AAddress%3A%20Not%20given%0D%0AGender%20of%20puppy%3A%20Either%0D%0AI%20plan%20on%20having%20this%20dog%20for%3A%20Family%20pet%20%26%20hiking%0D%0A%0D%0AMy%20current%20living%20situation%20and%20the%20animals%20in%20my%20home%3A%0D%0AOne%20yard.%0D%0AOne%20cat%3F%20Yes. {"focus":"ready-title","href":"mailto:pdagoldens@gmail.com?subject=Puppy%20application%20from%20Test%20O%27Person&body=Name%3A%20Test%20O%27Person%0D%0AEmail%3A%20test%40example.com%0D%0APhone%3A%20555-0100%0D%0AAddress%3A%20Not%20given%0D%0AGender%20of%20puppy%3A%20Either%0D%0AI%20plan%20on%20having%20this%20dog%20for%3A%20Family%20pet%20%26%20hiking%0D%0A%0D%0AMy%20current%20living%20situation%20and%20the%20animals%20in%20my%20home%3A%0D%0AOne%20yard.%0D%0AOne%20cat%3F%20Yes.","text":"Name: Test O'Person\nEmail: test@example.com\nPhone: 555-0100\nAddress: Not given\nGender of puppy: Either\nI plan on having this dog for: Family pet & hiking\n\nMy current living situation and the animals in my home:\nOne yard.\nOne cat? Yes."}
+copied Name: Test O'Person
+Email: test@example.com
+Phone: 555-0100
+Address: Not given
+Gender of puppy: Either
+I plan on having this dog for: Family pet & hiking
+
+My current living situation and the animals in my home:
+One yard.
+One cat? Yes. Copied
+axe done []
+errors ["outside mailto:pdagoldens@gmail.com?subject=Puppy%20application%20fr"]
+firefox phone  {"over":0,"h":4202,"wide":[]} []
+firefox phone puppies.html {"over":0,"h":3604,"wide":[]} []
+firefox phone apply.html {"over":0,"h":2168,"wide":[]} []
+firefox laptop  {"over":0,"h":3515,"wide":[]} []
+firefox laptop puppies.html {"over":0,"h":2632,"wide":[]} []
+firefox laptop apply.html {"over":0,"h":1779,"wide":[]} []
+webkit phone  {"over":0,"h":4201,"wide":[]} []
+webkit phone puppies.html {"over":0,"h":3603,"wide":[]} []
+webkit phone apply.html {"over":0,"h":2182,"wide":[]} []
+webkit laptop  {"over":0,"h":3515,"wide":[]} []
+webkit laptop puppies.html {"over":0,"h":2631,"wide":[]} []
+webkit laptop apply.html {"over":0,"h":1787,"wide":[]} []
+
+/home/runner/work/pda-goldens/pda-goldens/dist/404.html
+   1:1    error  DOCTYPE should be uppercase                                                      doctype-style
+  36:251  error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  36:255  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  36:259  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  42:34   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  42:38   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+
+/home/runner/work/pda-goldens/pda-goldens/dist/apply.html
+   1:1    error  DOCTYPE should be uppercase                                                      doctype-style
+  52:153  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  52:157  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  65:34   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  65:38   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+
+/home/runner/work/pda-goldens/pda-goldens/dist/dogs.html
+   1:1    error  DOCTYPE should be uppercase                                                      doctype-style
+  59:306  error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  59:310  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  59:314  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  65:34   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  65:38   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+
+/home/runner/work/pda-goldens/pda-goldens/dist/index.html
+   1:1    error  DOCTYPE should be uppercase                                                      doctype-style
+  43:136  error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  43:140  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  43:144  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  50:68   error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  50:72   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  50:76   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  92:34   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  92:38   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+
+/home/runner/work/pda-goldens/pda-goldens/dist/puppies.html
+   1:1    error  DOCTYPE should be uppercase                                                      doctype-style
+  38:135  error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  38:139  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  38:143  error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  57:72   error  " " should be replaced with "&nbsp;" (non-breaking space) in telephone number    tel-non-breaking
+  57:76   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  57:80   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  69:34   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+  69:38   error  "-" should be replaced with "&#8209;" (non-breaking hyphen) in telephone number  tel-non-breaking
+
+✖ 35 problems (35 errors, 0 warnings)
+  35 errors and 0 warnings potentially fixable with the `--fix` option.
+
+More information:
+  https://html-validate.org/rules/doctype-style.html
+  https://html-validate.org/rules/tel-non-breaking.html
+
