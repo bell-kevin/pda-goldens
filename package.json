@@ -1,0 +1,14 @@
+{
+  "name": "pda-goldens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website for PDA Goldens, a golden retriever breeder in North Ogden, Utah",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}
